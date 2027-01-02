@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "D###SEATS",
+    "I###E####",
+    "R###R#B##",
+    "E#L#I#L#T",
+    "CEASEFIRE",
+    "T#U#S#T#L",
+    "O#N###Z#U",
+    "R#C#####G",
+    "#THROW##U"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "DIRECTOR",
+      "clue": "Role Karan Johar returns to in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar return to direction",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "SEATS",
+      "clue": "Lok Sabha places the commission will redraw",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delimitation Commission formed",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SERIES",
+      "clue": "What South Africa won 2-1 against India",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa win women's T20I series",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "BLITZ",
+      "clue": "Fast chess Carlsen conquered a 10th time",
+      "topic": "sports",
+      "source": {
+        "title": "Carlsen wins World Blitz",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "LAUNCH",
+      "clue": "What ISRO plans 14 of in 2027",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ISRO 14 launches planned",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "TELUGU",
+      "clue": "Language cinema in the New Year headlines",
+      "topic": "entertainment",
+      "source": {
+        "title": "Telugu film reactions",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CEASEFIRE",
+      "clue": "48-hour pause Russia and Ukraine announced",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia Ukraine ceasefire",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "THROW",
+      "clue": "Action naming India's cup sport",
+      "topic": "sports",
+      "source": {
+        "title": "India throwball titles",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "2D",
+          "guess": "SERIES"
+        },
+        {
+          "word": "7A",
+          "guess": "THROW"
+        },
+        {
+          "word": "4D",
+          "guess": "LAUNCH"
+        },
+        {
+          "word": "5D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "6A",
+          "guess": "CEASEFIRE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "1D",
+          "guess": "DIRECTOR"
+        },
+        {
+          "word": "3D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "4D",
+          "guess": "LAUNCH"
+        },
+        {
+          "word": "2D",
+          "guess": "SERIES"
+        },
+        {
+          "word": "6A",
+          "guess": "CEASEFIRE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LAUNCH"
+        },
+        {
+          "word": "6A",
+          "guess": "CEASEFIRE"
+        },
+        {
+          "word": "3D",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "2A",
+          "guess": "SEATS"
+        },
+        {
+          "word": "5D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "2D",
+          "guess": "SERIES"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

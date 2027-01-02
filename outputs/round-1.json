@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "####S####",
+    "##C#E####",
+    "##RONALDO",
+    "##I#S###S",
+    "K#CHESS#C",
+    "I#K#X#M#A",
+    "N#E###I#R",
+    "GST###T##",
+    "######H##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SENSEX",
+      "clue": "Benchmark that closed near 82,832",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex and Nifty fall on oil prices",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "CRICKET",
+      "clue": "Sport where Axar Patel took four wickets in Rajkot",
+      "topic": "sports",
+      "source": {
+        "title": "India look to seal the three-match T20I series against Sri Lanka",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "RONALDO",
+      "clue": "Al Nassr star eight goals from a thousand",
+      "topic": "sports",
+      "source": {
+        "title": "Cristiano Ronaldo scores 992nd career goal",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "OSCAR",
+      "clue": "Golden statuette in Eastwood's obituary headline",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clint Eastwood dies at 96",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "KING",
+      "clue": "SRK release whose advance bookings crossed Rs 20 crore",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 1",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "CHESS",
+      "clue": "Game of kings heading to Chennai next year",
+      "topic": "sports",
+      "source": {
+        "title": "Chennai conducting the inaugural Total Chess World Championship Tour",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "SMITH",
+      "clue": "Steve who joined the PSL for three years",
+      "topic": "sports",
+      "source": {
+        "title": "Steve Smith signs PSL deal with Multan Sultans",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "GST",
+      "clue": "Three-letter levy whose arrest powers were removed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha clears all 3 GST-related bills",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "3A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "2D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "7D",
+          "guess": "SMITH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "OSCAR"
+        },
+        {
+          "word": "6A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "3A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "8A",
+          "guess": "GST"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "GST"
+        },
+        {
+          "word": "1D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "3A",
+          "guess": "RONALDO"
+        },
+        {
+          "word": "5D",
+          "guess": "KING"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

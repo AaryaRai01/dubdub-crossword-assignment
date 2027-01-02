@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "###CRORE#",
+    "#######X#",
+    "####RADIO",
+    "##S##R#L#",
+    "#SHUTTLE#",
+    "##R##I###",
+    "#SIXES###",
+    "##N##T###",
+    "TREND####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "CRORE",
+      "clue": "Unit in King's Rs 200 milestone",
+      "topic": "entertainment",
+      "source": {
+        "title": "King crosses Rs 200 crore",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "EXILE",
+      "clue": "Hasina's life in India she tried to end",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hasina return refused",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "RADIO",
+      "clue": "Broadcast of the year-end address",
+      "topic": "other",
+      "source": {
+        "title": "Mann Ki Baat final 2026",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "ARTIST",
+      "clue": "Anjalee Kapoor Rai's role in the King row",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Durga scene defence",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "SHRINE",
+      "clue": "Vaishno Devi holy place pilgrims returned to",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vaishno Devi pilgrimage resumes",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SHUTTLE",
+      "clue": "Feathered projectile in Sarma's sport",
+      "topic": "sports",
+      "source": {
+        "title": "Sarma re-elected badminton president",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "SIXES",
+      "clue": "Shots Saharan hit a record 18 of",
+      "topic": "sports",
+      "source": {
+        "title": "Uday Saharan record 18 sixes",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TREND",
+      "clue": "What Salman Khan was doing online",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan trending",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SIXES"
+        },
+        {
+          "word": "1A",
+          "guess": "CRORE"
+        },
+        {
+          "word": "6A",
+          "guess": "SHUTTLE"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTIST"
+        },
+        {
+          "word": "8A",
+          "guess": "TREND"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CRORE"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTIST"
+        },
+        {
+          "word": "8A",
+          "guess": "TREND"
+        },
+        {
+          "word": "7A",
+          "guess": "SIXES"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EXILE"
+        },
+        {
+          "word": "5D",
+          "guess": "SHRINE"
+        },
+        {
+          "word": "1A",
+          "guess": "CRORE"
+        },
+        {
+          "word": "4D",
+          "guess": "ARTIST"
+        },
+        {
+          "word": "8A",
+          "guess": "TREND"
+        },
+        {
+          "word": "7A",
+          "guess": "SIXES"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

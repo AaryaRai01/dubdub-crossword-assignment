@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "##BARRIER",
+    "##E######",
+    "REALITY##",
+    "##C##R#S#",
+    "#SHAFALI#",
+    "#W###D#X#",
+    "#E#SCENE#",
+    "#E#####S#",
+    "#P#######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "BARRIER",
+      "clue": "Trade obstacle China investigated",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China US trade probes",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BEACH",
+      "clue": "Sandy shore in the New Year plan",
+      "topic": "other",
+      "source": {
+        "title": "Marina beach New Year plan",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "REALITY",
+      "clue": "Kiran Abbavaram film that earned Rs 7 crore",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kiran Abbavaram Reality box office",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "TRADE",
+      "clue": "Free agreements Modi wants states to use",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modi on FTAs and export gains",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "SIXES",
+      "clue": "Shots Sooryavanshi hit seven of",
+      "topic": "sports",
+      "source": {
+        "title": "Sooryavanshi 66 off 25",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SHAFALI",
+      "clue": "Verma who scored 61 against South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "Shafali Verma leads India women win",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "SWEEP",
+      "clue": "3-0 series result India sealed in Pune",
+      "topic": "sports",
+      "source": {
+        "title": "India sweep T20I series 3-0",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SCENE",
+      "clue": "Part of King cut after protests",
+      "topic": "entertainment",
+      "source": {
+        "title": "King scene cut after protests",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "4D",
+          "guess": "SIXES"
+        },
+        {
+          "word": "5D",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "6A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "2A",
+          "guess": "REALITY"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "2A",
+          "guess": "REALITY"
+        },
+        {
+          "word": "5D",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "1A",
+          "guess": "BARRIER"
+        },
+        {
+          "word": "6A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "5D",
+          "guess": "SWEEP"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAFALI"
+        },
+        {
+          "word": "2A",
+          "guess": "REALITY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

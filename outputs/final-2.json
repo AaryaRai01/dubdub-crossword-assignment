@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "CIRCLE###",
+    "U#A#####M",
+    "B#N#METRO",
+    "A#K#####B",
+    "#WIZARD#I",
+    "##N###R#L",
+    "##G#PEACE",
+    "######W##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CIRCLE",
+      "clue": "Film reuniting Kangana and Madhavan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kangana Madhavan Circle",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CUBA",
+      "clue": "Island in tensions shaking Dalal Street",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex volatile",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RANKING",
+      "clue": "List Sooryavanshi climbed 27 places in",
+      "topic": "sports",
+      "source": {
+        "title": "Sooryavanshi ICC rankings",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MOBILE",
+      "clue": "Network reaching 99 per cent of villages",
+      "topic": "current_affairs",
+      "source": {
+        "title": "4G reaches villages",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "METRO",
+      "clue": "Underground trains on New Year's Eve",
+      "topic": "other",
+      "source": {
+        "title": "Delhi Metro New Year services",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "WIZARD",
+      "clue": "Harry Potter's kind, drawing crore viewers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter JioHotstar viewers",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "DRAW",
+      "clue": "Rain-forced Melbourne Test result",
+      "topic": "sports",
+      "source": {
+        "title": "Melbourne Test draw",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "PEACE",
+      "clue": "What Ronaldo appealed for",
+      "topic": "sports",
+      "source": {
+        "title": "Ronaldo peace appeal",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DRAW"
+        },
+        {
+          "word": "7A",
+          "guess": "PEACE"
+        },
+        {
+          "word": "1A",
+          "guess": "CIRCLE"
+        },
+        {
+          "word": "2D",
+          "guess": "RANKING"
+        },
+        {
+          "word": "5A",
+          "guess": "WIZARD"
+        },
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CIRCLE"
+        },
+        {
+          "word": "5A",
+          "guess": "WIZARD"
+        },
+        {
+          "word": "6D",
+          "guess": "DRAW"
+        },
+        {
+          "word": "7A",
+          "guess": "PEACE"
+        },
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "1A",
+          "guess": "CIRCLE"
+        },
+        {
+          "word": "3D",
+          "guess": "MOBILE"
+        },
+        {
+          "word": "6D",
+          "guess": "DRAW"
+        },
+        {
+          "word": "7A",
+          "guess": "PEACE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

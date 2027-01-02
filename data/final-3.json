@@ -1,0 +1,275 @@
+{
+  "news_date": "2027-01-01",
+  "items": [
+    {
+      "topic": "sports",
+      "headline": "Carlsen wins World Blitz title for 10th time",
+      "full_text": "Magnus Carlsen wins the 2026 FIDE World Blitz Championship in Istanbul for the 10th time.",
+      "source": {
+        "title": "Carlsen wins World Blitz",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "BLITZ",
+          "clue_easy": "Fast chess Carlsen conquered a 10th time",
+          "clue_hard": "Lightning format in Istanbul",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "South Africa beat India to win women's T20I series",
+      "full_text": "South Africa defeat India by seven wickets in the final women's T20I to win the series 2-1.",
+      "source": {
+        "title": "South Africa win women's T20I series",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "SERIES",
+          "clue_easy": "What South Africa won 2-1 against India",
+          "clue_hard": "Set of matches decided in Potchefstroom",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "India secure direct entry to LA28 Olympics cricket",
+      "full_text": "India's men's and women's cricket teams secure automatic qualification for the Los Angeles 2028 Olympics.",
+      "source": {
+        "title": "India LA28 cricket entry",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "OLYMPIC",
+          "clue_easy": "Games India qualified for in cricket",
+          "clue_hard": "LA28 event returning after 128 years",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Sports Ministry suspends Boxing Federation",
+      "full_text": "The Sports Ministry suspends the Boxing Federation of India over governance deficiencies and seeks fresh elections.",
+      "source": {
+        "title": "Boxing Federation suspended",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "BOXING",
+          "clue_easy": "Federation suspended by the Sports Ministry",
+          "clue_hard": "Ring sport facing fresh elections",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Jumanji Open World opens in India",
+      "full_text": "Dwayne Johnson's Jumanji Open World opens in India, English version leading collections.",
+      "source": {
+        "title": "Jumanji opens in India",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "JUMANJI",
+          "clue_easy": "Dwayne Johnson film opening in India",
+          "clue_hard": "Board-game adventure back in cinemas",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Karan Johar to return to direction in 2027",
+      "full_text": "Karan Johar announces he will return to direction in 2027, bidding goodbye to Koffee With Karan.",
+      "source": {
+        "title": "Karan Johar return to direction",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "DIRECTOR",
+          "clue_easy": "Role Karan Johar returns to in 2027",
+          "clue_hard": "Filmmaker's chair he missed",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Spirit teaser in New Year entertainment headlines",
+      "full_text": "Prabhas film Spirit teaser features in New Year entertainment headlines.",
+      "source": {
+        "title": "Spirit teaser headlines",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "TEASER",
+          "clue_easy": "Spirit preview in the headlines",
+          "clue_hard": "Short glimpse before a trailer",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Centre forms Delimitation Commission",
+      "full_text": "The Centre constitutes a Delimitation Commission to redraw Lok Sabha and Assembly constituency boundaries.",
+      "source": {
+        "title": "Delimitation Commission formed",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "SEATS",
+          "clue_easy": "Lok Sabha places the commission will redraw",
+          "clue_hard": "Constituency units being remapped",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "ISRO plans 14 space launches in 2027",
+      "full_text": "ISRO plans 14 launches in 2027 with a focus on national space missions.",
+      "source": {
+        "title": "ISRO 14 launches planned",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "LAUNCH",
+          "clue_easy": "What ISRO plans 14 of in 2027",
+          "clue_hard": "Rocket lift-off, fourteen times",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Russia and Ukraine announce 48-hour ceasefire",
+      "full_text": "Russia and Ukraine begin a 48-hour ceasefire for New Year.",
+      "source": {
+        "title": "Russia Ukraine ceasefire",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "CEASEFIRE",
+          "clue_easy": "48-hour pause Russia and Ukraine announced",
+          "clue_hard": "Guns silent for New Year",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Yes Bank shares fall after SMBC deal approval",
+      "full_text": "Yes Bank shares decline after its board approves a major SMBC investment deal.",
+      "source": {
+        "title": "Yes Bank shares fall",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "SHARES",
+          "clue_easy": "Yes Bank units that fell after the deal",
+          "clue_hard": "Stock pieces in the SMBC story",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "other",
+      "headline": "World welcomes New Year 2027 with fireworks",
+      "full_text": "Countries across the world welcome 2027 with fireworks, music and celebrations.",
+      "source": {
+        "title": "World welcomes 2027",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "FIREWORK",
+          "clue_easy": "Sky display welcoming 2027",
+          "clue_hard": "New Year burst over celebrations",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "India win throwball titles",
+      "full_text": "India win men's and women's titles at the International Throwball Cup 2026 in Arunachal Pradesh.",
+      "source": {
+        "title": "India throwball titles",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "THROW",
+          "clue_easy": "Action naming India's cup sport",
+          "clue_hard": "Toss at the heart of throwball",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Aakasamlo Oka Tara reactions in Telugu cinema",
+      "full_text": "Telugu film Aakasamlo Oka Tara reactions feature in entertainment headlines.",
+      "source": {
+        "title": "Telugu film reactions",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "TELUGU",
+          "clue_easy": "Language cinema in the New Year headlines",
+          "clue_hard": "Industry of Aakasamlo Oka Tara",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Adani Wind turbine platform gets approval",
+      "full_text": "Adani New Industries 5 MW wind turbine platform gets government approval.",
+      "source": {
+        "title": "Adani wind turbine approval",
+        "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-january-1-2027-top-12-national-international-sports-and-business-news/articleshow/137197900.cms",
+        "published_date": "2027-01-01"
+      },
+      "candidates": [
+        {
+          "answer": "TURBINE",
+          "clue_easy": "Wind machine Adani got approved",
+          "clue_hard": "5 MW platform spinning for power",
+          "salience": 2
+        }
+      ]
+    }
+  ]
+}

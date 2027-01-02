@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##V######",
+    "AWARD#S##",
+    "##C##GOLF",
+    "##C#T#L#I",
+    "#CINEMA#N",
+    "##N#M#R#A",
+    "##E#P###L",
+    "####L####",
+    "HORSE####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "VACCINE",
+      "clue": "HPV jab that crossed one crore doses",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HPV vaccine doses cross one crore",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "AWARD",
+      "clue": "Bal Puraskar presented by President Murmu",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Murmu presents Bal Puraskar",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SOLAR",
+      "clue": "Renewable source in India's record capacity addition",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India record renewable capacity addition",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "GOLF",
+      "clue": "Fairway game at the TATA Open",
+      "topic": "sports",
+      "source": {
+        "title": "Kshitij Kaul leads TATA Open",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FINAL",
+      "clue": "Title match awaiting Yamalapalli",
+      "topic": "sports",
+      "source": {
+        "title": "Sahaja reaches ITF final in Pune",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "TEMPLE",
+      "clue": "Tirumala shrine Dhanush visited",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dhanush visits Tirumala",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "CINEMA",
+      "clue": "Industry buzzing over a Chiranjeevi-Kamal pairing",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chiranjeevi Kamal Haasan collaboration rumour",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HORSE",
+      "clue": "Animal Ram Charan was praised for riding",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ram Charan horse-riding skills",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "FINAL"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLF"
+        },
+        {
+          "word": "8A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "1D",
+          "guess": "VACCINE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "6D",
+          "guess": "TEMPLE"
+        },
+        {
+          "word": "7A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "1D",
+          "guess": "VACCINE"
+        },
+        {
+          "word": "5D",
+          "guess": "FINAL"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SOLAR"
+        },
+        {
+          "word": "1D",
+          "guess": "VACCINE"
+        },
+        {
+          "word": "2A",
+          "guess": "AWARD"
+        },
+        {
+          "word": "8A",
+          "guess": "HORSE"
+        },
+        {
+          "word": "5D",
+          "guess": "FINAL"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

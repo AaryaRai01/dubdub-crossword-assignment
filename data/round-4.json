@@ -1,0 +1,275 @@
+{
+  "news_date": "2026-12-27",
+  "items": [
+    {
+      "topic": "sports",
+      "headline": "India sweep T20I series 3-0 against Sri Lanka",
+      "full_text": "India defeat Sri Lanka by 17 runs in Pune, sealing a 3-0 T20I series whitewash with 259 for 6.",
+      "source": {
+        "title": "India sweep T20I series 3-0",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "SWEEP",
+          "clue_easy": "3-0 series result India sealed in Pune",
+          "clue_hard": "Whitewash of Sri Lanka",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Sooryavanshi 66 off 25 blows Sri Lanka away",
+      "full_text": "Vaibhav Sooryavanshi scores 66 off 25 balls with seven sixes as India post 259 against Sri Lanka.",
+      "source": {
+        "title": "Sooryavanshi 66 off 25",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "SIXES",
+          "clue_easy": "Shots Sooryavanshi hit seven of",
+          "clue_hard": "Boundary-clearing hits in the 66 off 25",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Shafali Verma 61 leads India women to T20I win",
+      "full_text": "Shafali Verma scores 61 as India women beat South Africa by five wickets in the first T20I.",
+      "source": {
+        "title": "Shafali Verma leads India women win",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "SHAFALI",
+          "clue_easy": "Verma who scored 61 against South Africa",
+          "clue_hard": "Opener behind the five-wicket win",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Erigaisi and Praggnanandhaa stumble at World Rapid chess",
+      "full_text": "Arjun Erigaisi and R Praggnanandhaa fall to three points after four rounds of the World Rapid Championship.",
+      "source": {
+        "title": "Erigaisi Praggnanandhaa World Rapid",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "CHESS",
+          "clue_easy": "Game where Erigaisi and Praggnanandhaa stumbled",
+          "clue_hard": "Rapid board battle in Istanbul",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "King day 4 nets Rs 168 crore, trails Jawan and Pathaan",
+      "full_text": "By day four Shah Rukh Khan's King nets about Rs 168 crore in India, trailing Jawan and Pathaan.",
+      "source": {
+        "title": "King box office day 4",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "JAWAN",
+          "clue_easy": "SRK hit King is trailing at the box office",
+          "clue_hard": "Earlier blockbuster ahead of King",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Salman Khan film Monster announced for May 2027",
+      "full_text": "The film Monster starring Salman Khan and Nayanthara is announced, with release locked for 27 May 2027.",
+      "source": {
+        "title": "Salman Khan Monster announced",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "MONSTER",
+          "clue_easy": "Salman Khan film announced for May 2027",
+          "clue_hard": "Title glimpse with Nayanthara",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "King fight scene cut after protests",
+      "full_text": "Director Siddharth Anand confirms King cut a fight scene after protests by Hindu groups.",
+      "source": {
+        "title": "King scene cut after protests",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "SCENE",
+          "clue_easy": "Part of King cut after protests",
+          "clue_hard": "Fight sequence removed from the film",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Modi urges states to turn FTAs into export gains",
+      "full_text": "PM Modi urges states to convert free-trade agreements into export gains, targeting a $1 trillion export milestone.",
+      "source": {
+        "title": "Modi on FTAs and export gains",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "TRADE",
+          "clue_easy": "Free agreements Modi wants states to use",
+          "clue_hard": "Deals behind the $1 trillion target",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Srinagar decade-high snowfall disrupts flights",
+      "full_text": "Srinagar's decade-high snowfall disrupts flights and roads in Kashmir.",
+      "source": {
+        "title": "Srinagar snowfall disrupts flights",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "FLIGHT",
+          "clue_easy": "What Srinagar snow disrupted",
+          "clue_hard": "Air travel halted by decade-high snow",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "AIADMK council backs EPS, passes 19 resolutions",
+      "full_text": "The AIADMK general council reaffirms faith in Edappadi K Palaniswami and passes 19 resolutions.",
+      "source": {
+        "title": "AIADMK council backs EPS",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "COUNCIL",
+          "clue_easy": "AIADMK body that backed EPS",
+          "clue_hard": "General meeting passing 19 resolutions",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Tamil Nadu win both national basketball titles",
+      "full_text": "Tamil Nadu win both titles at the national basketball championships in Indore, beating Indian Railways and Kerala.",
+      "source": {
+        "title": "Tamil Nadu basketball titles",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "TITLE",
+          "clue_easy": "What Tamil Nadu won twice in Indore",
+          "clue_hard": "Championship crown, twice over",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Punjab win national women's hockey championship",
+      "full_text": "Rajwinder Kaur scores the only goal as Punjab beat Odisha to win the national women's hockey championship.",
+      "source": {
+        "title": "Punjab win women's hockey title",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "HOCKEY",
+          "clue_easy": "Sport Punjab's women conquered nationally",
+          "clue_hard": "Stick game decided by Rajwinder's goal",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Kiran Abbavaram film Reality earns Rs 7 crore",
+      "full_text": "Kiran Abbavaram's Reality earns Rs 7 crore, entertainment headlines report.",
+      "source": {
+        "title": "Kiran Abbavaram Reality box office",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "REALITY",
+          "clue_easy": "Kiran Abbavaram film that earned Rs 7 crore",
+          "clue_hard": "Title that is also a TV genre",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "China completes US trade barrier probes",
+      "full_text": "China completes two investigations into US trade barriers but withholds its findings.",
+      "source": {
+        "title": "China US trade probes",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "BARRIER",
+          "clue_easy": "Trade obstacle China investigated",
+          "clue_hard": "Probe subject withheld by Beijing",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "other",
+      "headline": "Marina and ECR beaches may stay open till midnight on Dec 31",
+      "full_text": "Chennai residents want Marina and ECR beaches open till midnight on 31 December, with police guidelines coming.",
+      "source": {
+        "title": "Marina beach New Year plan",
+        "url": "https://brieflyai.in/day/2026-12-27",
+        "published_date": "2026-12-27"
+      },
+      "candidates": [
+        {
+          "answer": "BEACH",
+          "clue_easy": "Marina spot Chennai wants open till midnight",
+          "clue_hard": "Sandy shore in the New Year plan",
+          "salience": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "###CINEMA",
+    "#T#Y####C",
+    "#R#B####T",
+    "#U#E#T##O",
+    "#MARKET#R",
+    "#P###N###",
+    "####SNOW#",
+    "#####I###",
+    "###KISHAN"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "CINEMA",
+      "clue": "Big screen behind the Christmas box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "King earns Rs 99 crore worldwide",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "CYBER",
+      "clue": "Digital heist via 1,113 transactions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bank of Maharashtra cyber heist",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ACTOR",
+      "clue": "Veteran performer who criticised Dhurandhar",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naseeruddin Shah on Dhurandhar",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "TRUMP",
+      "clue": "White House occupant eyeing white-collar jobs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump orders offshoring review",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "TENNIS",
+      "clue": "Paddle game won by Thakkar and Ghosh",
+      "topic": "sports",
+      "source": {
+        "title": "Manav and Swastika win table tennis titles",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MARKET",
+      "clue": "Dalal Street on 25 December",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stock markets closed for Christmas",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "SNOW",
+      "clue": "White fall behind train cancellations",
+      "topic": "other",
+      "source": {
+        "title": "Snow alert for northern hills",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "KISHAN",
+      "clue": "Batter behind the 30-run series-sealing win",
+      "topic": "sports",
+      "source": {
+        "title": "India beat Sri Lanka by 30 runs in Cuttack",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KISHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "3D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "5A",
+          "guess": "MARKET"
+        },
+        {
+          "word": "1D",
+          "guess": "CYBER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "2D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "5A",
+          "guess": "MARKET"
+        },
+        {
+          "word": "1D",
+          "guess": "CYBER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

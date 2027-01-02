@@ -1,0 +1,275 @@
+{
+  "news_date": "2026-12-26",
+  "items": [
+    {
+      "topic": "sports",
+      "headline": "Sahaja Yamalapalli storms into ITF final in Pune",
+      "full_text": "Sahaja Yamalapalli storms into the final of the USD 30,000 women's ITF tournament in Pune, beating Franziska Sziedat 6-2, 6-0.",
+      "source": {
+        "title": "Sahaja reaches ITF final in Pune",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "FINAL",
+          "clue_easy": "Match Sahaja reached in Pune",
+          "clue_hard": "Title match awaiting Yamalapalli",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Tamil Nadu men and women reach national basketball finals",
+      "full_text": "Tamil Nadu men and women post narrow semifinal wins to enter the 76th National Basketball Championships finals.",
+      "source": {
+        "title": "Tamil Nadu reach basketball finals",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "BASKET",
+          "clue_easy": "Hoop sport Tamil Nadu reached both finals in",
+          "clue_hard": "Game of Pranav Prince's 23 points",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Meghna Sajjanar wins national 10m air rifle title",
+      "full_text": "Meghna Sajjanar wins the women's 10m air rifle title at the Pune national championships, months after giving birth.",
+      "source": {
+        "title": "Meghna Sajjanar wins air rifle title",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "RIFLE",
+          "clue_easy": "Air weapon in Meghna Sajjanar's national title",
+          "clue_hard": "10m event won after motherhood",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Richa Ghosh reaches 100 T20Is for India",
+      "full_text": "India wicketkeeper Richa Ghosh becomes the sixth Indian woman to play 100 T20 Internationals, against South Africa in Benoni.",
+      "source": {
+        "title": "Richa Ghosh reaches 100 T20Is",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "KEEPER",
+          "clue_easy": "Richa Ghosh's role behind the stumps",
+          "clue_hard": "Gloved player reaching 100 T20Is",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Dhanush visits Tirumala with sons",
+      "full_text": "Dhanush visits Tirumala with his sons, entertainment headlines report.",
+      "source": {
+        "title": "Dhanush visits Tirumala",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "TEMPLE",
+          "clue_easy": "Tirumala shrine Dhanush visited",
+          "clue_hard": "Hill shrine in the Dhanush headline",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Ram Charan horse-riding skills in headlines",
+      "full_text": "Ram Charan's horse-riding skills feature in the day's entertainment headlines.",
+      "source": {
+        "title": "Ram Charan horse-riding skills",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "HORSE",
+          "clue_easy": "Animal Ram Charan was praised for riding",
+          "clue_hard": "Mount in the Ram Charan headline",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Chiranjeevi and Kamal Haasan collaboration rumoured",
+      "full_text": "A possible Chiranjeevi-Kamal Haasan collaboration features in entertainment headlines.",
+      "source": {
+        "title": "Chiranjeevi Kamal Haasan collaboration rumour",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "CINEMA",
+          "clue_easy": "Industry buzzing over a Chiranjeevi-Kamal pairing",
+          "clue_hard": "Big screen behind the collaboration rumour",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "India adds record 51.69 GW renewable capacity in 2026",
+      "full_text": "India adds 51.69 gigawatts of renewable energy capacity between January and November 2026, its highest-ever annual addition.",
+      "source": {
+        "title": "India record renewable capacity addition",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "SOLAR",
+          "clue_easy": "Renewable source in India's record capacity addition",
+          "clue_hard": "Sun power in the 51.69 GW story",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Seafood exports reach record Rs 73,890 crore",
+      "full_text": "India's seafood exports rise 18.4 per cent to a record Rs 73,890 crore in 2025-26.",
+      "source": {
+        "title": "Seafood exports record",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "EXPORT",
+          "clue_easy": "What seafood trade did to reach Rs 73,890 crore",
+          "clue_hard": "Outward trade that set a seafood record",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "President Murmu presents Bal Puraskar 2026",
+      "full_text": "President Murmu presents the Pradhan Mantri Rashtriya Bal Puraskar 2026 to young achievers.",
+      "source": {
+        "title": "President Murmu presents Bal Puraskar",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "AWARD",
+          "clue_easy": "Bal Puraskar presented by President Murmu",
+          "clue_hard": "Honour for young achievers",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "HPV vaccine doses cross one crore in India",
+      "full_text": "Over one crore doses of the HPV vaccine have been administered under the national vaccination campaign.",
+      "source": {
+        "title": "HPV vaccine doses cross one crore",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "VACCINE",
+          "clue_easy": "HPV jab that crossed one crore doses",
+          "clue_hard": "Shot in the national campaign",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "other",
+      "headline": "Veer Bal Diwas observed across India",
+      "full_text": "India observes Veer Bal Diwas commemorating Sahibzada Zorawar Singh and Sahibzada Fateh Singh.",
+      "source": {
+        "title": "Veer Bal Diwas observed",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "TRIBUTE",
+          "clue_easy": "What Veer Bal Diwas pays to the Sahibzadas",
+          "clue_hard": "Remembrance observed on 26 December",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Kshitij Kaul fires 63 to lead TATA Open golf",
+      "full_text": "Delhi golfer Kshitij Naveed Kaul shoots eight-under 63 to lead the TATA Open by two shots at 20-under.",
+      "source": {
+        "title": "Kshitij Kaul leads TATA Open",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "GOLF",
+          "clue_easy": "Sport Kshitij Kaul leads with a 63",
+          "clue_hard": "Fairway game at the TATA Open",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Balakrishna film Dada box office dips",
+      "full_text": "Balakrishna's Dada sees a box office dip, entertainment headlines report.",
+      "source": {
+        "title": "Balakrishna Dada box office",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "TICKET",
+          "clue_easy": "What dipped for Balakrishna's Dada",
+          "clue_hard": "Box-office sale that slowed",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "China to respond to US semiconductor restrictions",
+      "full_text": "China announces its intention to respond to new US semiconductor export restrictions.",
+      "source": {
+        "title": "China response to US chip restrictions",
+        "url": "https://www.edexlive.com/sunshine-jottings/school-assembly-news-today-december-26-2026-headlines-business-sports-thought-word-gk",
+        "published_date": "2026-12-26"
+      },
+      "candidates": [
+        {
+          "answer": "CHIP",
+          "clue_easy": "Semiconductor in the US-China restrictions row",
+          "clue_hard": "Tiny circuit at the centre of export curbs",
+          "salience": 2
+        }
+      ]
+    }
+  ]
+}

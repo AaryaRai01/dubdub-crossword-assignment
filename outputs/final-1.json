@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#STREAM##",
+    "#Q######R",
+    "RUPEE###O",
+    "#A######C",
+    "#SENSEX#K",
+    "#H##P###E",
+    "###BALLOT",
+    "####C####",
+    "#FIDE####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "STREAM",
+      "clue": "How OTT movies reach viewers",
+      "topic": "entertainment",
+      "source": {
+        "title": "OTT releases trending",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SQUASH",
+      "clue": "Racket sport Divyanshi Jain conquered in Hong Kong",
+      "topic": "sports",
+      "source": {
+        "title": "Divyanshi Jain squash title",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ROCKET",
+      "clue": "Pinaka weapon DRDO flight-tested",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DRDO Pinaka rocket test",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "RUPEE",
+      "clue": "Currency that weakened to 93.50 a dollar",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rupee weakens",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SENSEX",
+      "clue": "Index up almost 100 points",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex Nifty mixed trade",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "SPACE",
+      "clue": "Where the G1 module is headed",
+      "topic": "other",
+      "source": {
+        "title": "Gaganyaan module tests",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "BALLOT",
+      "clue": "Paper ordered instead of EVMs in Bengaluru",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ballot papers for Bengaluru polls",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "FIDE",
+      "clue": "Chess body whose circuit Tata Steel joined",
+      "topic": "sports",
+      "source": {
+        "title": "Tata Steel Chess India FIDE Circuit",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "7A",
+          "guess": "FIDE"
+        },
+        {
+          "word": "2D",
+          "guess": "ROCKET"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "BALLOT"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STREAM"
+        },
+        {
+          "word": "1D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "2D",
+          "guess": "ROCKET"
+        },
+        {
+          "word": "7A",
+          "guess": "FIDE"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "BALLOT"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ROCKET"
+        },
+        {
+          "word": "4A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "BALLOT"
+        },
+        {
+          "word": "3A",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "1D",
+          "guess": "SQUASH"
+        },
+        {
+          "word": "7A",
+          "guess": "FIDE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

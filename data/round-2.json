@@ -1,0 +1,275 @@
+{
+  "news_date": "2026-12-25",
+  "items": [
+    {
+      "topic": "sports",
+      "headline": "India beat Sri Lanka by 30 runs in Cuttack to seal series",
+      "full_text": "India beat Sri Lanka by 30 runs in Cuttack to seal the series in their 2,000th international match, Ishan Kishan starring.",
+      "source": {
+        "title": "India beat Sri Lanka by 30 runs in Cuttack",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "KISHAN",
+          "clue_easy": "Ishan who starred in India's Cuttack win",
+          "clue_hard": "Batter behind the 30-run series-sealing win",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Smriti Mandhana hits 19th international hundred",
+      "full_text": "Smriti Mandhana hits her 19th international hundred, the most ever in women's cricket.",
+      "source": {
+        "title": "Smriti Mandhana hits 19th international hundred",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "CENTURY",
+          "clue_easy": "Mandhana's 19th in international cricket",
+          "clue_hard": "Hundred that made women's cricket history",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Shreyanka Patil smashes record 31 runs in an over",
+      "full_text": "Karnataka batter Shreyanka Patil sets a women's List-A record by scoring 31 runs in an over against Tripura.",
+      "source": {
+        "title": "Shreyanka Patil record 31 runs in an over",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "RECORD",
+          "clue_easy": "What Shreyanka Patil set with 31 in an over",
+          "clue_hard": "List-A mark broken against Tripura",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Manav Thakkar and Swastika Ghosh win table tennis titles",
+      "full_text": "Manav Thakkar and Swastika Ghosh win the men's and women's titles at the National-ranking table tennis tournament in Chennai.",
+      "source": {
+        "title": "Manav and Swastika win table tennis titles",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "TENNIS",
+          "clue_easy": "Table sport whose national titles were won in Chennai",
+          "clue_hard": "Paddle game won by Thakkar and Ghosh",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "King opens at Rs 49 crore India net on day 1",
+      "full_text": "Shah Rukh Khan's King opens at about Rs 49 crore India net on day one and Rs 99 crore worldwide.",
+      "source": {
+        "title": "King earns Rs 99 crore worldwide",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "CINEMA",
+          "clue_easy": "Where King's Rs 49 crore opening happened",
+          "clue_hard": "Big screen behind the Christmas box office",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Avengers Doomsday nears Rs 450 crore in India",
+      "full_text": "Avengers: Doomsday reaches Rs 439.50 crore in India after nine days despite King's release.",
+      "source": {
+        "title": "Avengers Doomsday nears Rs 450 crore in India",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "MARVEL",
+          "clue_easy": "Studio behind Doomsday's Rs 439 crore run",
+          "clue_hard": "Comic universe of the Doomsday film",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Suhana Khan praised for action avatar in King",
+      "full_text": "Suhana Khan makes her theatrical debut in King and receives praise for her action avatar.",
+      "source": {
+        "title": "Suhana Khan action avatar in King",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "DEBUT",
+          "clue_easy": "Suhana Khan's first theatrical outing in King",
+          "clue_hard": "First big-screen appearance, for Suhana",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Sheikh Hasina to return to Bangladesh on 28 December",
+      "full_text": "Sheikh Hasina says she will return on 28 December via the Benapole land port, prompting stepped-up border security.",
+      "source": {
+        "title": "Sheikh Hasina return to Bangladesh",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "BORDER",
+          "clue_easy": "Where security rose ahead of Hasina's return",
+          "clue_hard": "Benapole crossing point",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Stock markets closed for Christmas",
+      "full_text": "Indian stock markets are closed for Christmas Day.",
+      "source": {
+        "title": "Stock markets closed for Christmas",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "MARKET",
+          "clue_easy": "What stayed shut for Christmas",
+          "clue_hard": "Dalal Street on 25 December",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Sarvam AI loss widens to Rs 366 crore on GPU costs",
+      "full_text": "AI startup Sarvam reports FY26 loss widened to Rs 366 crore on GPU costs with Rs 45 crore revenue.",
+      "source": {
+        "title": "Sarvam AI loss widens on GPU costs",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "STARTUP",
+          "clue_easy": "Sarvam, whose loss widened on GPU costs",
+          "clue_hard": "Young AI firm with Rs 45 crore revenue",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Trump orders review of corporate offshoring",
+      "full_text": "US President Trump orders a review of corporate offshoring to assess restrictions on moving white-collar jobs abroad.",
+      "source": {
+        "title": "Trump orders offshoring review",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "TRUMP",
+          "clue_easy": "President who ordered an offshoring review",
+          "clue_hard": "White House occupant eyeing white-collar jobs",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "other",
+      "headline": "Snow alert for Jammu and Kashmir, Ladakh and Himachal",
+      "full_text": "A snow alert runs till 28 December for Jammu and Kashmir, Ladakh and Himachal, with trains cancelled.",
+      "source": {
+        "title": "Snow alert for northern hills",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "SNOW",
+          "clue_easy": "What the northern hills were warned about",
+          "clue_hard": "White fall behind train cancellations",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Vaibhav Sooryavanshi debate grows over India call-up",
+      "full_text": "The clamour for Vaibhav Sooryavanshi's fast-tracked inclusion into the senior Indian team is growing.",
+      "source": {
+        "title": "Vaibhav Sooryavanshi India call-up debate",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "TEENAGER",
+          "clue_easy": "Sooryavanshi, at the centre of the call-up debate",
+          "clue_hard": "Young batter fans want fast-tracked",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Naseeruddin Shah doubles down on Dhurandhar row",
+      "full_text": "Naseeruddin Shah doubles down on calling Dhurandhar propaganda-driven cinema.",
+      "source": {
+        "title": "Naseeruddin Shah on Dhurandhar",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "ACTOR",
+          "clue_easy": "Naseeruddin Shah's profession in the Dhurandhar row",
+          "clue_hard": "Veteran performer who criticised Dhurandhar",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Bank of Maharashtra Rs 92 crore cyber heist probe",
+      "full_text": "A cyberattack on Bank of Maharashtra led to Rs 92.54 crore stolen via 1,113 transactions.",
+      "source": {
+        "title": "Bank of Maharashtra cyber heist",
+        "url": "https://brieflyai.in/day/2026-12-25",
+        "published_date": "2026-12-25"
+      },
+      "candidates": [
+        {
+          "answer": "CYBER",
+          "clue_easy": "Kind of attack that stole Rs 92 crore from a bank",
+          "clue_hard": "Digital heist via 1,113 transactions",
+          "salience": 2
+        }
+      ]
+    }
+  ]
+}

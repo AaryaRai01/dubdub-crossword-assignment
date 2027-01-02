@@ -1,0 +1,275 @@
+{
+  "news_date": "2026-12-30",
+  "items": [
+    {
+      "topic": "sports",
+      "headline": "Praggnanandhaa beats Carlsen at World Blitz",
+      "full_text": "Praggnanandhaa beats Magnus Carlsen at the World Blitz Chess Championship and stays in the title race.",
+      "source": {
+        "title": "Praggnanandhaa beats Carlsen",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "BLITZ",
+          "clue_easy": "Fast chess format Praggnanandhaa beat Carlsen in",
+          "clue_hard": "Lightning chess championship",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Sooryavanshi jumps into ICC T20I top 15",
+      "full_text": "Vaibhav Sooryavanshi jumps 27 places to enter the ICC T20I top 15, Abhishek sharing number one.",
+      "source": {
+        "title": "Sooryavanshi ICC rankings",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "RANKING",
+          "clue_easy": "List Sooryavanshi climbed 27 places in",
+          "clue_hard": "ICC order of T20I batters",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Rain forces draw in Melbourne Test",
+      "full_text": "Rain forces a draw in the Melbourne Test as New Zealand retain a 1-0 series lead over Australia.",
+      "source": {
+        "title": "Melbourne Test draw",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "DRAW",
+          "clue_easy": "Rain-forced Melbourne Test result",
+          "clue_hard": "No winner at the MCG",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Ronaldo makes peace appeal to world leaders",
+      "full_text": "Cristiano Ronaldo makes an emotional peace appeal to world leaders, saying stop the war.",
+      "source": {
+        "title": "Ronaldo peace appeal",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "PEACE",
+          "clue_easy": "What Ronaldo appealed for",
+          "clue_hard": "Stop-the-war plea, in one word",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Harry Potter draws 1.2 crore Indian viewers on JioHotstar",
+      "full_text": "Harry Potter works its magic on JioHotstar with 1.2 crore Indian viewers.",
+      "source": {
+        "title": "Harry Potter JioHotstar viewers",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "WIZARD",
+          "clue_easy": "Harry Potter's kind, drawing crore viewers",
+          "clue_hard": "Magic user of Hogwarts",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Avengers Doomsday India collection reaches Rs 488 crore",
+      "full_text": "Avengers Doomsday eyes the Rs 500 crore mark as its India collection reaches Rs 488 crore.",
+      "source": {
+        "title": "Doomsday Rs 488 crore India",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "CRORE",
+          "clue_easy": "Unit in Doomsday's Rs 488 India tally",
+          "clue_hard": "Box-office counting unit",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Kangana Ranaut and R Madhavan reunite for Circle",
+      "full_text": "Kangana Ranaut and R Madhavan reunite for Circle, set for a January 29 release.",
+      "source": {
+        "title": "Kangana Madhavan Circle",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "CIRCLE",
+          "clue_easy": "Film reuniting Kangana and Madhavan",
+          "clue_hard": "Round shape, January release",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Parliament passes Anti-Doping Bill",
+      "full_text": "Parliament passes the Anti-Doping Bill, criminalising supply of banned drugs in sports.",
+      "source": {
+        "title": "Anti-Doping Bill passed",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "DOPING",
+          "clue_easy": "Banned-drug practice Parliament criminalised supply for",
+          "clue_hard": "Cheating the Anti-Doping Bill targets",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Lok Sabha wraps Winter Session with seven bills",
+      "full_text": "Lok Sabha wraps up the Winter Session with seven bills and 141 per cent productivity.",
+      "source": {
+        "title": "Winter Session ends",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "SESSION",
+          "clue_easy": "Parliament sitting that wrapped up",
+          "clue_hard": "Winter meeting of the Lok Sabha",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Sharad Pawar biopic poster unveiled",
+      "full_text": "Supriya Sule unveils the first poster of a Sharad Pawar biopic exploring his six-decade career.",
+      "source": {
+        "title": "Sharad Pawar biopic poster",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "BIOPIC",
+          "clue_easy": "Film type announced for Sharad Pawar",
+          "clue_hard": "Life-story movie with a first poster",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "4G reaches 99 per cent of India's villages",
+      "full_text": "4G network reaches 99 per cent of India's villages and 5G users cross 50 crore, the minister says.",
+      "source": {
+        "title": "4G reaches villages",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "MOBILE",
+          "clue_easy": "Network reaching 99 per cent of villages",
+          "clue_hard": "Phone connectivity in the Scindia claim",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "other",
+      "headline": "Delhi Metro to run till 1 am on New Year's Eve",
+      "full_text": "Delhi Metro extends services on most corridors until 1 am on New Year's Eve.",
+      "source": {
+        "title": "Delhi Metro New Year services",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "METRO",
+          "clue_easy": "Delhi transport running till 1 am",
+          "clue_hard": "Underground trains on New Year's Eve",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Modi lauds Pranav for World Rapid triumph",
+      "full_text": "PM Modi lauds Pranav for his World Rapid chess triumph, praising sharp thinking.",
+      "source": {
+        "title": "Modi lauds Pranav",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "CHESS",
+          "clue_easy": "Game of Pranav's triumph Modi praised",
+          "clue_hard": "Board battle behind the praise",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Prabhas Spirit pre-teaser gets UA certificate",
+      "full_text": "Prabhas film Spirit pre-teaser gets a UA 13+ certificate and runs three minutes.",
+      "source": {
+        "title": "Spirit pre-teaser certificate",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "TEASER",
+          "clue_easy": "Three-minute Spirit preview certified UA",
+          "clue_hard": "Pre-trailer glimpse of Prabhas film",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Sensex under 82,500 amid US-Cuba tensions",
+      "full_text": "Dalal Street is volatile amid US-Cuba tensions, Sensex under 82,500 and Nifty nearly 50 points down.",
+      "source": {
+        "title": "Sensex volatile",
+        "url": "https://www.dailymattr.com/news/day/2026-12-30",
+        "published_date": "2026-12-30"
+      },
+      "candidates": [
+        {
+          "answer": "CUBA",
+          "clue_easy": "Island in tensions shaking Dalal Street",
+          "clue_hard": "Caribbean nation in the market headline",
+          "salience": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "news_date": "2026-12-24",
+  "items": [
+    {
+      "topic": "sports",
+      "headline": "India look to seal T20I series against Sri Lanka in Cuttack",
+      "full_text": "India play Sri Lanka in the second T20I in Cuttack looking to seal the three-match series after winning the first game in Rajkot.",
+      "source": {
+        "title": "India look to seal the three-match T20I series against Sri Lanka",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "CRICKET",
+          "clue_easy": "Bat-and-ball sport in today's India-Sri Lanka T20I",
+          "clue_hard": "Sport where Axar Patel took four wickets in Rajkot",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Shreyas Iyer named captain for ODI series against Zimbabwe",
+      "full_text": "Shreyas Iyer is named captain for India's three-match ODI series against Zimbabwe, with Virat Kohli and Rohit Sharma in the squad.",
+      "source": {
+        "title": "Shreyas Iyer is named captain for India's ODI series against Zimbabwe",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "CAPTAIN",
+          "clue_easy": "Role Shreyas Iyer takes for the Zimbabwe ODI series",
+          "clue_hard": "Iyer's new job, with Kohli and Rohit under him",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Chennai to host inaugural Total Chess World Championship Tour",
+      "full_text": "Chennai will conduct the inaugural Total Chess World Championship Tour next year.",
+      "source": {
+        "title": "Chennai conducting the inaugural Total Chess World Championship Tour",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "CHESS",
+          "clue_easy": "Board game whose world tour Chennai will host",
+          "clue_hard": "Game of kings heading to Chennai next year",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Cristiano Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+      "full_text": "Cristiano Ronaldo scores his 992nd career goal as Al Nassr win the Saudi Super Cup, nearing 1,000 career goals.",
+      "source": {
+        "title": "Cristiano Ronaldo scores 992nd career goal",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "RONALDO",
+          "clue_easy": "Footballer who scored his 992nd career goal",
+          "clue_hard": "Al Nassr star eight goals from a thousand",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "King box office day 1: Shah Rukh Khan film earns Rs 27 crore",
+      "full_text": "Shah Rukh Khan's King earns Rs 27 crore on day one, with Christmas advance bookings crossing Rs 20 crore.",
+      "source": {
+        "title": "King box office collection day 1",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "KING",
+          "clue_easy": "Shah Rukh Khan film that opened on Christmas Eve",
+          "clue_hard": "SRK release whose advance bookings crossed Rs 20 crore",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Avengers Doomsday passes Salaar lifetime India collection in 7 days",
+      "full_text": "Avengers: Doomsday surpasses Salaar's lifetime India box office collection in just seven days.",
+      "source": {
+        "title": "Avengers Doomsday surpasses Salaar India collection",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "DOOMSDAY",
+          "clue_easy": "Marvel film that passed Salaar's India total in a week",
+          "clue_hard": "Avengers title racing past box-office records",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Clint Eastwood dies at 96",
+      "full_text": "Oscar-winning Hollywood actor and director Clint Eastwood dies at the age of 96.",
+      "source": {
+        "title": "Clint Eastwood dies at 96",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "OSCAR",
+          "clue_easy": "Award won by the late Clint Eastwood",
+          "clue_hard": "Golden statuette in Eastwood's obituary headline",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Lok Sabha clears all 3 GST-related bills",
+      "full_text": "Parliament's Winter Session sees the Lok Sabha clear all three GST-related bills, removing tax officers' arrest powers.",
+      "source": {
+        "title": "Lok Sabha clears all 3 GST-related bills",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "GST",
+          "clue_easy": "Tax in the three bills the Lok Sabha cleared",
+          "clue_hard": "Three-letter levy whose arrest powers were removed",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Sensex and Nifty fall as crude oil prices rise",
+      "full_text": "Sensex and Nifty fall for a second day as crude oil prices remain above $90 per barrel.",
+      "source": {
+        "title": "Sensex and Nifty fall on oil prices",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "SENSEX",
+          "clue_easy": "Mumbai index that fell with the Nifty",
+          "clue_hard": "Benchmark that closed near 82,832",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Azim Premji named for 2026 Indira Gandhi Prize",
+      "full_text": "Wipro founder Azim Premji is named recipient of the 2026 Indira Gandhi Prize for Peace, Disarmament and Development.",
+      "source": {
+        "title": "Azim Premji named for Indira Gandhi Prize",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "WIPRO",
+          "clue_easy": "Company founded by prize-winner Azim Premji",
+          "clue_hard": "Premji's IT firm",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Indian Air Force inducts indigenous HTT-40 Ankur trainer",
+      "full_text": "The Indian Air Force inducts the indigenous HTT-40 Ankur aircraft for initial training of trainee pilots.",
+      "source": {
+        "title": "IAF inducts HTT-40 Ankur trainer aircraft",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "PILOT",
+          "clue_easy": "Trainee the new HTT-40 Ankur will train",
+          "clue_hard": "Person learning to fly in the Ankur",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Magnitude 4.8 earthquake hits Himachal's Kangra",
+      "full_text": "A magnitude 4.8 earthquake hits Kangra in Himachal Pradesh.",
+      "source": {
+        "title": "Earthquake hits Himachal's Kangra",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "TREMOR",
+          "clue_easy": "What Kangra felt at magnitude 4.8",
+          "clue_hard": "Ground shake reported in Himachal",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "other",
+      "headline": "CAT 2026 results declared, 12 students score 100 percentile",
+      "full_text": "CAT 2026 results are declared by IIM Indore, with 12 students securing a 100 percentile score.",
+      "source": {
+        "title": "CAT 2026 results declared",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "RESULT",
+          "clue_easy": "What IIM Indore declared for CAT 2026",
+          "clue_hard": "Outcome awaited by MBA aspirants",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Steve Smith signs three-year PSL deal with Multan Sultans",
+      "full_text": "Australian batsman Steve Smith signs a three-year contract worth about Rs 27 crore in the PSL with Multan Sultans.",
+      "source": {
+        "title": "Steve Smith signs PSL deal with Multan Sultans",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "SMITH",
+          "clue_easy": "Australian batter who signed for Multan Sultans",
+          "clue_hard": "Steve who joined the PSL for three years",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "BTS reunion headlines South Korea entertainment roundup",
+      "full_text": "A BTS reunion and KPop Demon Hunters at the Oscars headline South Korea's 2026 entertainment roundup.",
+      "source": {
+        "title": "BTS reunion headlines Korea entertainment roundup",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/school-assembly-headlines-for-december-24-check-top-india-international-business-sports-and-education-news/articleshow/136983449.cms",
+        "published_date": "2026-12-24"
+      },
+      "candidates": [
+        {
+          "answer": "REUNION",
+          "clue_easy": "What BTS fans are celebrating in the Korea roundup",
+          "clue_hard": "Comeback together, for a K-pop group",
+          "salience": 1
+        }
+      ]
+    }
+  ]
+}

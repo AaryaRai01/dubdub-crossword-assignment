@@ -1,0 +1,275 @@
+{
+  "news_date": "2026-12-29",
+  "items": [
+    {
+      "topic": "sports",
+      "headline": "Hans Niemann accuses Carlsen of swearing in blitz draw",
+      "full_text": "Hans Niemann accuses Magnus Carlsen of swearing loudly during a drawn blitz game at the World Rapid and Blitz Championship.",
+      "source": {
+        "title": "Niemann accuses Carlsen",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "CARLSEN",
+          "clue_easy": "Magnus accused of swearing in a blitz draw",
+          "clue_hard": "Norwegian champion in Niemann's claim",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Tata Steel Chess India joins FIDE Circuit",
+      "full_text": "Tata Steel Chess India earns a place in the FIDE Circuit 2026-27, with points toward the Candidates Tournament.",
+      "source": {
+        "title": "Tata Steel Chess India FIDE Circuit",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "FIDE",
+          "clue_easy": "Chess body whose circuit Tata Steel joined",
+          "clue_hard": "Federation behind the Candidates path",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Divyanshi Jain wins girls U-15 squash title in Hong Kong",
+      "full_text": "Divyanshi Jain captures the girls under-15 title at the HKFC International Junior Squash Open in Hong Kong.",
+      "source": {
+        "title": "Divyanshi Jain squash title",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "SQUASH",
+          "clue_easy": "Racket sport Divyanshi Jain conquered in Hong Kong",
+          "clue_hard": "Court game of the U-15 title",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Tom Blundell unbeaten 111 against Australia",
+      "full_text": "New Zealand wicketkeeper Tom Blundell scores an unbeaten 111 against Australia in the Melbourne Test.",
+      "source": {
+        "title": "Blundell unbeaten 111",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "TEST",
+          "clue_easy": "Five-day format of Blundell's 111",
+          "clue_hard": "Melbourne match type",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Complaint filed over King burqa scene",
+      "full_text": "A complaint is filed against Shah Rukh Khan and producers over portrayal of a burqa-clad woman in King.",
+      "source": {
+        "title": "Complaint over King scene",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "COMPLAINT",
+          "clue_easy": "Filed over a scene in King",
+          "clue_hard": "Formal objection to the film",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "King crosses Rs 350 crore worldwide",
+      "full_text": "Trade estimates put King over Rs 350 crore worldwide, with Avengers Doomsday at $1.54 billion.",
+      "source": {
+        "title": "King worldwide collection",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "GLOBAL",
+          "clue_easy": "Reach of King's Rs 350 crore tally",
+          "clue_hard": "Worldwide, in one word",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Avengers Doomsday reaches $1.54 billion",
+      "full_text": "Avengers Doomsday reaches $1.54 billion at the worldwide box office.",
+      "source": {
+        "title": "Doomsday $1.54 billion",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "BILLION",
+          "clue_easy": "Unit in Doomsday's $1.54 tally",
+          "clue_hard": "Thousand million, for Marvel",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "DRDO tests Pinaka long-range guided rocket",
+      "full_text": "DRDO successfully flight-tests an advanced Pinaka Long Range Guided Rocket at maximum range.",
+      "source": {
+        "title": "DRDO Pinaka rocket test",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "ROCKET",
+          "clue_easy": "Pinaka weapon DRDO flight-tested",
+          "clue_hard": "Guided projectile at maximum range",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Lok Sabha passes Railways Amendment Bill",
+      "full_text": "The Lok Sabha passes the Railways Amendment Bill 2026 for high-speed rail operations and security powers.",
+      "source": {
+        "title": "Railways Amendment Bill passed",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "RAILWAY",
+          "clue_easy": "Sector in the amendment bill Lok Sabha passed",
+          "clue_hard": "Tracks behind the high-speed law",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Ballot papers ordered for Bengaluru authority polls",
+      "full_text": "Karnataka election commission orders ballot papers instead of EVMs for Greater Bengaluru Authority elections.",
+      "source": {
+        "title": "Ballot papers for Bengaluru polls",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "BALLOT",
+          "clue_easy": "Paper ordered instead of EVMs in Bengaluru",
+          "clue_hard": "Voting slip making a comeback",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Sensex up, Nifty under 25,250 in mixed trade",
+      "full_text": "Dalal Street begins the last week of 2026 mixed, Sensex up almost 100 points and Nifty under 25,250.",
+      "source": {
+        "title": "Sensex Nifty mixed trade",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "SENSEX",
+          "clue_easy": "Index up almost 100 points",
+          "clue_hard": "Mumbai benchmark in mixed trade",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "other",
+      "headline": "ISRO Gaganyaan module clears environmental tests",
+      "full_text": "ISRO's Gaganyaan G1 module clears environmental tests, reports say.",
+      "source": {
+        "title": "Gaganyaan module tests",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "SPACE",
+          "clue_easy": "Realm of ISRO's Gaganyaan module",
+          "clue_hard": "Where the G1 module is headed",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Arsenal top Premier League",
+      "full_text": "Arsenal top the Premier League in the day's football headlines.",
+      "source": {
+        "title": "Arsenal top Premier League",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "ARSENAL",
+          "clue_easy": "Club topping the Premier League",
+          "clue_hard": "Gunners at the summit",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "OTT movie releases trend on 29 December",
+      "full_text": "New OTT movie releases feature among the day's trending entertainment topics.",
+      "source": {
+        "title": "OTT releases trending",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "STREAM",
+          "clue_easy": "How OTT movies reach viewers",
+          "clue_hard": "Watch online, in one verb",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Rupee weakens to about 93.50 per dollar",
+      "full_text": "The rupee weakens to about 93.50 against the US dollar in currency trade.",
+      "source": {
+        "title": "Rupee weakens",
+        "url": "https://brieflyai.in/day/2026-12-29",
+        "published_date": "2026-12-29"
+      },
+      "candidates": [
+        {
+          "answer": "RUPEE",
+          "clue_easy": "Currency that weakened to 93.50 a dollar",
+          "clue_hard": "Indian money in the forex headline",
+          "salience": 2
+        }
+      ]
+    }
+  ]
+}

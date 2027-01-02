@@ -1,0 +1,275 @@
+{
+  "news_date": "2026-12-28",
+  "items": [
+    {
+      "topic": "sports",
+      "headline": "V Pranav wins World Rapid chess title in Istanbul",
+      "full_text": "India's V Pranav wins the open World Rapid chess title in Istanbul, unbeaten on 10 points after beating Praggnanandhaa.",
+      "source": {
+        "title": "Pranav wins World Rapid chess",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "PRANAV",
+          "clue_easy": "Indian who won the World Rapid title",
+          "clue_hard": "Champion who beat Praggnanandhaa last",
+          "salience": 3
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Uday Saharan smashes 196 with record 18 sixes",
+      "full_text": "Punjab captain Uday Saharan smashes 196 off 107 balls against Goa with a record 18 sixes in the Vijay Hazare Trophy.",
+      "source": {
+        "title": "Uday Saharan record 18 sixes",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "SIXES",
+          "clue_easy": "Shots Saharan hit a record 18 of",
+          "clue_hard": "Boundary hits in the 196",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Manchester City beat Newcastle 2-1 in Premier League",
+      "full_text": "Manchester City defeat Newcastle United 2-1 in the Premier League, Haaland and Doku scoring.",
+      "source": {
+        "title": "Man City beat Newcastle",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "HAALAND",
+          "clue_easy": "City scorer against Newcastle",
+          "clue_hard": "Norwegian on target in the 2-1 win",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "Himanta Biswa Sarma re-elected badminton chief",
+      "full_text": "Himanta Biswa Sarma is re-elected president of the Badminton Association of India for another term.",
+      "source": {
+        "title": "Sarma re-elected badminton president",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "SHUTTLE",
+          "clue_easy": "Feathered projectile in Sarma's sport",
+          "clue_hard": "Birdie of the association he heads",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "King crosses Rs 200 crore gross in India",
+      "full_text": "Shah Rukh Khan's King crosses Rs 200 crore gross at the Indian box office in its opening weekend.",
+      "source": {
+        "title": "King crosses Rs 200 crore",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "CRORE",
+          "clue_easy": "Unit in King's Rs 200 milestone",
+          "clue_hard": "Ten million rupees, in box-office speak",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Malayalam producer Siyad Koker dies at 73",
+      "full_text": "Malayalam film producer Siyad Koker, who produced Summer in Bethlehem, dies aged 73.",
+      "source": {
+        "title": "Siyad Koker dies",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "PRODUCER",
+          "clue_easy": "Siyad Koker's role in Malayalam cinema",
+          "clue_hard": "Maker of Summer in Bethlehem",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Durga scene artist defends King sequence",
+      "full_text": "Artist Anjalee Kapoor Rai defends the Durga Puja sequence in King amid controversy.",
+      "source": {
+        "title": "King Durga scene defence",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "ARTIST",
+          "clue_easy": "Anjalee Kapoor Rai's role in the King row",
+          "clue_hard": "Performer defending the sequence",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Sheikh Hasina says return through Petrapole refused",
+      "full_text": "Sheikh Hasina says authorities refused to let her return from exile in India through the Petrapole border crossing.",
+      "source": {
+        "title": "Hasina return refused",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "EXILE",
+          "clue_easy": "Hasina's life in India she tried to end",
+          "clue_hard": "Forced stay away from home",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Vaishno Devi pilgrimage resumes after bad weather",
+      "full_text": "The pilgrimage to the Vaishno Devi shrine resumes after bad weather halted it for three days.",
+      "source": {
+        "title": "Vaishno Devi pilgrimage resumes",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "SHRINE",
+          "clue_easy": "Vaishno Devi holy place pilgrims returned to",
+          "clue_hard": "Destination of the resumed yatra",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Snow grounds flights at Srinagar airport",
+      "full_text": "Snow keeps flights grounded at Srinagar airport, with four airlines cancelling 26 flights.",
+      "source": {
+        "title": "Srinagar flights cancelled",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "AIRPORT",
+          "clue_easy": "Srinagar facility where 26 flights were cancelled",
+          "clue_hard": "Snowbound hub in Kashmir",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "GST bills returned to Lok Sabha by upper house",
+      "full_text": "The upper house returns three goods and services tax bills to the lower house after debate.",
+      "source": {
+        "title": "GST bills returned",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "SENATE",
+          "clue_easy": "Upper-house idea in the GST bill story",
+          "clue_hard": "Second chamber that returned the bills",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "other",
+      "headline": "Mann Ki Baat final programme of 2026",
+      "full_text": "PM Modi addresses the nation through his final Mann Ki Baat programme of 2026.",
+      "source": {
+        "title": "Mann Ki Baat final 2026",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "RADIO",
+          "clue_easy": "Medium of Mann Ki Baat",
+          "clue_hard": "Broadcast of the year-end address",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "sports",
+      "headline": "India women beat South Africa by five wickets",
+      "full_text": "India women defeat South Africa women by five wickets in the opening T20 International at Benoni.",
+      "source": {
+        "title": "India women beat South Africa",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "WICKET",
+          "clue_easy": "Unit of India's five-margin win in Benoni",
+          "clue_hard": "Dismissal in the T20I result",
+          "salience": 2
+        }
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "headline": "Salman Khan in day's trending entertainment topics",
+      "full_text": "Salman Khan features among the day's trending entertainment topics.",
+      "source": {
+        "title": "Salman Khan trending",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "TREND",
+          "clue_easy": "What Salman Khan was doing online",
+          "clue_hard": "Buzzword for viral topics",
+          "salience": 1
+        }
+      ]
+    },
+    {
+      "topic": "current_affairs",
+      "headline": "Sensex falls 250 points, Nifty below 25,200",
+      "full_text": "Sensex falls 250 points and Nifty slips below 25,200 in market trade.",
+      "source": {
+        "title": "Sensex falls 250 points",
+        "url": "https://semantic.news/india/2026-12-28/",
+        "published_date": "2026-12-28"
+      },
+      "candidates": [
+        {
+          "answer": "NIFTY",
+          "clue_easy": "Index that slipped below 25,200",
+          "clue_hard": "Benchmark beside the Sensex",
+          "salience": 2
+        }
+      ]
+    }
+  ]
+}
